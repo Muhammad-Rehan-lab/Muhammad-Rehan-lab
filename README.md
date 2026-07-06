@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi 👋, I'm Muhammad Rehan Afridi
 
-<!--
-**Muhammad-Rehan-lab/Muhammad-Rehan-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 About Me
 
-Here are some ideas to get you started:
+- 🎓 Bachelor of Science in Computer Science (CGPA: 3.67/4.00)
+- 📱 Flutter Developer
+- 💻 Software Developer
+- 🐍 Learning Python
+- 🗄️ SQL Enthusiast
+- 🌱 Currently improving my Flutter and Software Development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Skills
+
+- Flutter
+- Dart
+- Python (Basic)
+- SQL
+- JavaScript
+- C++
+- Object-Oriented Programming (OOP)
+- Git
+- GitHub
+
+---
+
+## 📜 Certifications
+
+- Google IT Support Professional Certificate
+- Google Crash Course on Python
+- Google IT Security
+- Google System Administration
+- Google Computer Networking
+- Google Operating Systems
+- Technical Support Fundamentals
+
+---
+
+## 🚀 Current Goal
+
+Build professional Flutter projects, contribute to GitHub, and secure a Software Development Internship.
+
+---
+
+## 📫 Contact
+
+📧 Email: ashankhanafridi@gmail.com
+
+📍 Kohat, Pakistan
